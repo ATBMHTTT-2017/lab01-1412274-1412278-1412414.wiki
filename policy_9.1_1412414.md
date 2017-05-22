@@ -1,4 +1,4 @@
-#Tạo các thành phần policy
+# Tạo các thành phần policy
 - Đầu tiên gán các quyền cho **lab01** để quản lý **policy**
 - Tiếp theo là tạo policy **ACCESS_DUAN** có **OLS_DUAN**
 - Gán **role ACCESS_DUAN_DBA** cho **lab01** để quản lý **policy** trên

@@ -1,4 +1,4 @@
-#Trưởng phòng được phép đọc dữ liệu dự án của tất cả phòng ban nhưng chỉ được phép ghi dữ liệu dự án thuộc phòng của mình.
+# Trưởng phòng được phép đọc dữ liệu dự án của tất cả phòng ban nhưng chỉ được phép ghi dữ liệu dự án thuộc phòng của mình.
 1. Grant quyền cho người quản trị chính sách này (**lab01**)
 2. Tạo policy **ACCESS_DUAN** có cột **OLS_DUAN**
 3. Grant role **ACCESS_DUAN_DBA** cho **lab01**
